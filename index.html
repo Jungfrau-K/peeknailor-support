@@ -4,26 +4,94 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Peeknailor サポート</title>
-<meta name="description" content="動画の好きな瞬間をFinderのサムネイルにするMacアプリ、Peeknailorのサポートページ">
+<meta name="description" content="動画の好きな瞬間をFinderのサムネイルにするMacアプリ、Peeknailorの使い方と、困ったときの直し方">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
 </head>
-<body>
-<nav><a href="index.html">サポート</a><a href="privacy.html">プライバシー</a><span class="lang"><a href="en/index.html" lang="en">English</a><a href="zh-hant/index.html" lang="zh-Hant">繁體中文</a><a href="ko/index.html" lang="ko">한국어</a></span></nav>
+<body class="guide">
+<nav><a href="index.html" aria-current="page">サポート</a><a href="privacy.html">プライバシー</a><span class="lang"><a href="en/index.html" lang="en">English</a><a href="zh-hant/index.html" lang="zh-Hant">繁體中文</a><a href="ko/index.html" lang="ko">한국어</a></span></nav>
 <main>
-<header><img src="icon.png" alt=""><h1>Peeknailor サポート</h1><p class="sub">動画の好きな瞬間を、Finderのサムネイルにするアプリです。</p></header>
-<h2>使い方</h2>
-<ol><li>動画やフォルダをウインドウにドロップします</li><li>候補やスライダーから、好きな瞬間を選びます</li><li>「適用」を押します</li></ol>
-<h2>よくある質問</h2>
-<h3>サムネイルが変わりません</h3><p>exFATのディスクでは、つなぎ直すまで表示が変わらないことがあります。ディスクを取り出して、もう一度つないでみてください。</p>
-<h3>クイックルックやギャラリー表示が変わりません</h3><p>変わるのは、アイコン、リスト、カラム表示とデスクトップです。クイックルックと、ギャラリー表示の大きなプレビューは変えられません。</p>
-<h3>元の表示に戻せますか</h3><p>はい。動画を読み込んで「元に戻す」を押すと、付けたサムネイルが外れます。</p>
-<h3>動画の画質は変わりますか</h3><p>変わりません。ファイルにカスタムアイコンを付けるだけで、映像と音声には手を加えません。</p>
-<h3>コピーしたらサムネイルが消えました</h3><p>zip圧縮や、ほかのディスクへのコピーで失われることがあります。その場合は、もう一度「適用」を押してください。</p>
-<h3>対応している形式は</h3><p>mp4 / mov / m4v です。</p>
-<h2 id="contact">お問い合わせ</h2>
-<p>お使いのmacOSのバージョンと、困っている内容を書いてお送りください。</p>
-<p><a href="mailto:jungfrau.development@gmail.com">jungfrau.development@gmail.com</a></p>
+<header><img src="icon.png" alt="" width="96" height="96"><h1>Peeknailor サポート</h1><p class="sub">動画の好きな瞬間を、Finderのサムネイルにするアプリです。</p></header>
+<ul class="jump"><li><a href="#start">はじめに</a></li><li><a href="#more">もっと使う</a></li><li><a href="#vr">VR動画</a></li><li><a href="#trouble">困ったとき</a></li><li><a href="#keys">ショートカット</a></li><li><a href="#contact">お問い合わせ</a></li></ul>
+
+<section id="start">
+<h2>はじめに</h2>
+<figure class="wide"><div class="screen"><img src="img/window.jpg" alt="Peeknailorの画面。左に動画の一覧、右に選んだ動画と候補が並んでいる" width="1800" height="1125"><b style="left:19%;top:36%">1</b><b style="left:68.5%;top:80.6%">2</b><b style="left:94.5%;top:91.2%">3</b></div><figcaption>画面の映像は、説明用にAIで作成したものです。</figcaption></figure>
+<ol class="steps">
+<li><h3>動画を入れる</h3><p>動画やフォルダを、ウインドウにドロップします。</p></li>
+<li><h3>場面を選ぶ</h3><p>並んだ候補から1枚を押します。細かく決めたいときは、映像の上のスライダーを動かします。</p></li>
+<li><h3>「サムネイルにする」を押す</h3><p>Finderに並ぶ絵が、選んだ場面に変わります。</p></li>
+</ol>
+<p class="note">フォルダを開くときに許可を求められたら、「許可」を押してください。同じフォルダでは、次から聞かれません。</p>
+</section>
+
+<section id="more">
+<h2>もっと使う</h2>
+<dl>
+<div><dt>たくさんの動画にまとめて付ける</dt><dd>一覧で動画を選んでから（全部なら⌘A）、位置を決めて「サムネイルにする」を押します。どの動画にも、同じ秒数の場面が付きます。</dd></div>
+<div><dt>元の表示に戻す</dt><dd>動画を右クリックして「サムネイルを外して元に戻す」を選びます。まとめて選べば、一度に戻せます。</dd></div>
+<div><dt>よい場面を選んでもらう</dt><dd>候補の下のキラキラの印で「おすすめ」に切り替わります。人、動物、風景のどれを優先するかは、設定（⌘,）で選べます。</dd></div>
+<div><dt>24枚の一覧をサムネイルにする</dt><dd>候補の下の格子の印を押すと、1本の流れを1枚に並べた絵になります。もう一度押すと、1枚の場面に戻ります。</dd></div>
+<div><dt>一部を大きく写す</dt><dd>虫めがねの横のスライダーで拡大し、映像をドラッグして位置を合わせます。</dd></div>
+<div><dt>zip、PDF、画像を見る</dt><dd>動画と同じ一覧に並びます。ダブルクリックで全画面表示になり、escで戻ります。zipとPDFは、開いているページをサムネイルにできます。</dd></div>
+</dl>
+</section>
+
+<section id="vr">
+<h2>VR動画</h2>
+<p>左右や上下に2つの絵が並ぶ動画は、自動で見分けて片方だけを切り出します。180度や360度の動画は、歪みを直して開きます。映像をドラッグすると向きが変わり、見えている向きがそのままサムネイルになります。</p>
+<div class="pair"><figure><div class="two"><img src="img/vr.jpg" alt="同じ海の絵が左右に2つ並んでいる" width="480" height="480"><img src="img/vr.jpg" alt="" width="480" height="480"></div><figcaption>元の動画</figcaption></figure><figure><div class="one"><img src="img/vr.jpg" alt="海の絵が1つだけになっている" width="480" height="480"></div><figcaption>サムネイル</figcaption></figure></div>
+<h3>見分け方が違っていたら</h3>
+<p>動画を右クリックして選び直します。ふつうの動画が半分に切れていたら「2Dとしてマーク」、VR動画なのに絵が2つ並んでいたら「3Dとしてマーク」です。</p>
+</section>
+
+<section id="trouble">
+<h2>困ったとき</h2>
+<details><summary>Finderのサムネイルが変わりません</summary><p>外付けのディスクなら、一度取り出して、つなぎ直してみてください。exFATという形式のディスクでは、付けたあと、つなぎ直すまで表示が変わらないことがあります。</p></details>
+<details><summary>クイックルックやギャラリー表示が変わりません</summary><p>変わるのは、アイコン、リスト、カラム表示とデスクトップです。クイックルックと、ギャラリー表示の大きなプレビューは、macOSが動画から直接作るため変えられません。</p></details>
+<details><summary>「サムネイルを設定できません」と出ます</summary><p>そのファイルやディスクに、書き込みができない状態です。Finderでファイルを選び、「ファイル」メニューの「情報を見る」で、「ロック」が入っていないかと、アクセス権が「読み出しのみ」になっていないかを確かめてください。</p></details>
+<details><summary>コピーや移動をしたら、サムネイルが消えました</summary><p>zip圧縮や、ほかのディスク、クラウドを通すと失われることがあります。もう一度「サムネイルにする」を押してください。</p></details>
+<details><summary>動画を開けません</summary><p>対応している動画は mp4、mov、m4v です。この形式でも、中の映像の種類によっては開けないことがあります。パスワード付きのzipとPDFも開けません。</p></details>
+<details><summary>動画の画質は変わりますか</summary><p>変わりません。ファイルにアイコンを付けるだけで、映像と音声には手を加えません。</p></details>
+<details><summary>動画が外部に送られることはありますか</summary><p>アプリが勝手に送ることはありません。場面を選ぶための解析も、すべてお使いのMacの中で行います。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p></details>
+<details><summary>一覧から外すと、動画も消えますか</summary><p>消えません。「一覧から外す」は、アプリの一覧から外すだけです。</p></details>
+<details><summary>アプリを削除すると、サムネイルはどうなりますか</summary><p>付けたサムネイルはそのまま残ります。元に戻したいときは、アプリを削除する前に「サムネイルを外して元に戻す」を選んでください。</p></details>
+<details><summary>アプリが使うディスクの容量を減らしたいです</summary><p>設定（⌘,）の「キャッシュ」で、保存した画像を消去できます。動画と、付けたサムネイルは消えません。</p></details>
+</section>
+
+<section id="keys">
+<h2>ショートカット</h2>
+<table>
+<tr><th scope="row"><kbd>スペース</kbd></th><td>再生と一時停止</td></tr>
+<tr><th scope="row"><kbd>←</kbd> <kbd>→</kbd></th><td>1コマずつ動かす</td></tr>
+<tr><th scope="row"><kbd>return</kbd></th><td>サムネイルにする</td></tr>
+<tr><th scope="row"><kbd>⌘</kbd> <kbd>A</kbd></th><td>すべて選択</td></tr>
+<tr><th scope="row"><kbd>⌘</kbd> <kbd>F</kbd></th><td>検索</td></tr>
+<tr><th scope="row"><kbd>⌘</kbd> <kbd>I</kbd></th><td>詳細情報</td></tr>
+<tr><th scope="row"><kbd>⌘</kbd> <kbd>,</kbd></th><td>設定</td></tr>
+</table>
+<p class="note">← → は、映像の側をクリックしてから使います。一覧をクリックしたあとは、選んでいる動画が移ります。</p>
+</section>
+
+<section id="spec">
+<h2>対応しているもの</h2>
+<table>
+<tr><th scope="row">Mac</th><td>macOS 13以降</td></tr>
+<tr><th scope="row">動画</th><td>mp4、mov、m4v</td></tr>
+<tr><th scope="row">そのほか</th><td>zip（cbz）、PDF、画像</td></tr>
+<tr><th scope="row">言語</th><td>日本語、英語、繁体字中国語、韓国語</td></tr>
+</table>
+</section>
+
+<section id="contact">
+<h2>お問い合わせ</h2>
+<p>解決しないときは、メールでお知らせください。次のことが書いてあると、早く調べられます。</p>
+<ul><li>macOSのバージョン（アップルメニューの「このMacについて」に出ます）</li><li>Peeknailorのバージョン（「Peeknailor」メニューの「Peeknailorについて」に出ます）</li><li>何をしたときに、どうなったか</li></ul>
+<p>動画のファイルを送っていただく必要はありません。</p>
+<p><a class="mail" href="mailto:jungfrau.development@gmail.com?subject=Peeknailor%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B&amp;body=macOS%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0D%0APeeknailor%E3%81%AE%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%9A%0D%0A%E5%9B%B0%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%EF%BC%9A%0D%0A">メールを書く</a></p>
+<p class="note">jungfrau.development@gmail.com</p>
+</section>
 </main>
 <footer>Peeknailor</footer>
 </body>
